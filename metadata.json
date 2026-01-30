@@ -1,0 +1,8 @@
+
+{
+  "name": "McCool Owens & McCool - Law & Dining",
+  "description": "A unique legal-themed dining experience in Carrollton, AL, blending professional excellence with world-class barbecue and hospitality.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
